@@ -9,7 +9,7 @@
   "types": "index.d.ts",
   "sideEffects": false,
   "scripts": {
-    "build": "node bundle.js",
+    "build": "node init && node bundle.js",
     "prepublish": "yarn build",
     "pretest": "yarn lint",
     "test": "popper-karma",
