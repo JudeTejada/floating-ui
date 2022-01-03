@@ -31,8 +31,8 @@
   ],
   "browserslist": "> 0.5%, not dead, not IE 11",
   "scripts": {
-    "dev": "rollup -c -w",
-    "build": "NODE_ENV=build rollup -c",
+    "dev": "node init && rollup -c -w",
+    "build": "node init && NODE_ENV=build rollup -c",
     "test": "jest test"
   },
   "author": "atomiks",

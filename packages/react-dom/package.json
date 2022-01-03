@@ -32,8 +32,8 @@
   "browserslist": "> 0.5%, not dead, not IE 11",
   "scripts": {
     "test": "jest test",
-    "build": "NODE_ENV=build rollup -c",
-    "dev": "parcel test/visual/index.html --dist-dir test/visual/dist"
+    "build": "node init && NODE_ENV=build rollup -c",
+    "dev": "node init && parcel test/visual/index.html --dist-dir test/visual/dist"
   },
   "author": "atomiks",
   "license": "MIT",
